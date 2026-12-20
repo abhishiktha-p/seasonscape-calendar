@@ -2,6 +2,8 @@
 
 A custom-drawn desktop calendar with smooth month transitions, dark and light themes, automatic local event saving, and 12 interactive animated seasonal scenes.
 
+<img width="1920" height="1020" alt="Calendar" src="https://github.com/user-attachments/assets/c15c2513-7c16-4eb9-a3e0-228c512fd61a" />
+
 ## Features
 
 - **Month Grid & Transitions** — Smooth slide animations between months, today highlighting, weekend shading, and event markers.
